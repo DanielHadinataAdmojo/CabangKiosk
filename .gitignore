@@ -1,0 +1,29 @@
+# Lingkungan & Kredensial
+.env
+*.ini
+!pytest.ini
+*.key
+*.pem
+*_api_key*.txt
+*midtrans*.txt
+*secret*.txt
+midtrans_test.txt
+config/active_config.json
+config/runtime/
+
+# Database Lokal & Log Runtime
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+.pytest_cache/

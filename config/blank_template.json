@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "1.0.0",
+  "description": "Template Kosongan Netral untuk CabangKiosk. Pengguna awam dapat mengisi identitas usaha, produk, dan tarif secara fleksibel tanpa mengunci domain bisnis tertentu.",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "address": "",
+    "phone": "",
+    "footer_note": "Terima kasih atas kunjungan Anda"
+  },
+  "unit_settings": {
+    "primary_unit": "item",
+    "unit_label": "Item",
+    "requires_scale": false,
+    "min_measurement": 1.0,
+    "step_measurement": 1.0,
+    "precision": 0
+  },
+  "catalog": [],
+  "addons": [],
+  "pricing_rules": {
+    "tax_percentage": 0.0,
+    "service_fee": 0.0,
+    "rounding_method": "none",
+    "min_transaction_amount": 0.0
+  },
+  "ui_labels": {
+    "welcome_title": "Selamat Datang",
+    "welcome_subtitle": "Silakan pilih layanan atau produk Anda",
+    "item_select_prompt": "Pilih Produk / Layanan",
+    "measurement_prompt": "Tentukan Jumlah / Berat",
+    "confirmation_prompt": "Periksa Rincian Pesanan Anda",
+    "payment_prompt": "Pindai QRIS untuk Menyelesaikan Pembayaran",
+    "success_title": "Pembayaran Berhasil!",
+    "receipt_header": "STRUK PEMBELIAN",
+    "receipt_footer": "Simpan struk ini sebagai bukti transaksi."
+  },
+  "system_settings": {
+    "kiosk_idle_timeout_seconds": 60,
+    "auto_print_receipt": true,
+    "enable_mock_hardware": true,
+    "printer_name": "auto",
+    "paper_width_mm": 58,
+    "scale_port": "COM3",
+    "scale_baudrate": 115200
+  }
+}
